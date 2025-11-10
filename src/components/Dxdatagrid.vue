@@ -3,7 +3,6 @@
     ref="dataGridRef"
     :data-source="store"
     key-expr="id"
-    
     :show-borders="true"
     :row-alternation-enabled="true"
     :column-auto-width="true"
