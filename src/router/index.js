@@ -37,7 +37,7 @@ router.beforeEach(async (to) => {
  if (!authStore.isAuthenticated && to.name === 'home') {
     return { name: 'Login' }
   }
-  
+
 
   if (authStore.isAuthenticated && to.name === 'Login') {
     return { name: 'Dashboard' }

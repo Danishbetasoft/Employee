@@ -2,7 +2,7 @@ import axios from 'axios'
 import { useAuthStore } from '@/stores/auth'
 
 export const apiClient = axios.create({
-  baseURL: 'http://localhost:3000',
+  baseURL: 'http://192.168.1.10:3000',
 })
 
 apiClient.interceptors.request.use((config) => {
@@ -12,4 +12,3 @@ apiClient.interceptors.request.use((config) => {
   }
   return config
 })
-  
